@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+normalized/
+render/
+stills/
+render.log
+*.wav
+bin/
+verify/

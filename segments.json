@@ -1,0 +1,40 @@
+{
+  "sample_rate": 44100,
+  "pause_between_parts": 0.5,
+  "total_duration": 339.156009,
+  "hum_gain": 0.0357,
+  "parts": [
+    {
+      "index": 1,
+      "source": "why it sucksNvidia CEO 1.mp3",
+      "file": "normalized/part1.wav",
+      "start": 0.0,
+      "duration": 91.271995,
+      "end": 91.271995
+    },
+    {
+      "index": 2,
+      "source": "why it sucks navidia CEO 2.mp3",
+      "file": "normalized/part2.wav",
+      "start": 91.771995,
+      "duration": 88.824014,
+      "end": 180.596009
+    },
+    {
+      "index": 3,
+      "source": "why it sucks Nvidia CEO 3.mp3",
+      "file": "normalized/part3.wav",
+      "start": 181.096009,
+      "duration": 64.271995,
+      "end": 245.368005
+    },
+    {
+      "index": 4,
+      "source": "why it sucks Nvidia CEO 4.mp3",
+      "file": "normalized/part4.wav",
+      "start": 245.868005,
+      "duration": 93.288005,
+      "end": 339.156009
+    }
+  ]
+}
